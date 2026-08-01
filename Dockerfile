@@ -1,4 +1,4 @@
-FROM node:24-bookworm-slim AS web
+FROM node:25-bookworm-slim AS web
 WORKDIR /app/web
 RUN chown -R node:node /app
 USER node
